@@ -7,7 +7,7 @@ Telegram gift scraper. Hits `t.me/nft/<slug>-<id>`, extracts traits, owner, and 
 ```bash
 git clone https://github.com/crytosleep/cry2parse
 cd cry2parse
-go build -o c2p ./cmd/cry2parse
+go build -o c2p.exe ./cmd/cry2parse
 ```
 
 Requires Go 1.23+.
@@ -16,16 +16,16 @@ Requires Go 1.23+.
 
 ```bash
 # Parse a full collection → auto-saves to <model>_<date>.json
-c2p start --model iongem
+c2p.exe start --model iongem
 
 # Filter by background
-c2p start --model iongem --background black
+c2p.exe start --model iongem --background black
 
 # Custom output path
-c2p start --model iongem --output ./out/iongem.json
+c2p.exe start --model iongem --output ./out/iongem.json
 
 # Include gifted-by metadata
-c2p start --model iongem --full
+c2p.exe start --model iongem --full
 ```
 
 Output is always a valid JSON array written to a file. Nothing goes to stdout. Progress bar renders to stderr.
