@@ -5,7 +5,7 @@ Telegram gift scraper. Hits `t.me/nft/<slug>-<id>`, extracts traits, owner, and 
 ## install
 
 ```bash
-git clone https://github.com/cry2sleep/cry2parse
+git clone https://github.com/crytosleep/cry2parse
 cd cry2parse
 go build -o c2p ./cmd/cry2parse
 ```
